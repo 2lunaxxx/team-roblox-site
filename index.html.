@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TEAM ROBLOX</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:#222;font-family:Arial,sans-serif}
+header{background:#c90024;color:white;text-align:center;padding:35px 15px}
+.logo{width:100px;height:100px;border:5px solid white;border-radius:22px;display:grid;place-items:center;margin:auto;font-size:42px;font-weight:bold}
+h1{font-size:35px;margin:15px 0 5px}
+nav{background:#a9001d;padding:15px;text-align:center}
+nav a{color:white;text-decoration:none;margin:10px;font-weight:bold}
+main{max-width:900px;margin:auto;padding:25px 16px}
+.hero{text-align:center;background:#fff0f2;border-radius:20px;padding:35px 15px}
+h2{color:#c90024}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px}
+.card{padding:22px;border:2px solid #eee;border-radius:16px}
+.btn{display:inline-block;background:#c90024;color:white;padding:15px 25px;border-radius:12px;text-decoration:none;font-weight:bold}
+footer{background:#a9001d;color:white;text-align:center;padding:25px}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">TR</div>
+<h1>TEAM ROBLOX</h1>
+<p>ИГРАЕМ • ПОБЕЖДАЕМ • РАЗВИВАЕМСЯ</p>
+</header>
+<nav>
+<a href="#about">О команде</a>
+<a href="#players">Игроки</a>
+<a href="#news">Новости</a>
+</nav>
+<main>
+<section class="hero">
+<h2>Добро пожаловать в TEAM ROBLOX!</h2>
+<p>Мы — игровая команда, которая объединяет игроков Roblox.</p>
+<a class="btn" href="join.html">ВСТУПИТЬ В КОМАНДУ</a>
+</section>
+<section id="about">
+<h2>О команде</h2>
+<p>TEAM ROBLOX — место для общения, игр и новых побед!</p>
+</section>
+<section id="players">
+<h2>Наш состав</h2>
+<div class="cards">
+<div class="card"><h3>👑 Основатель</h3><p>Скоро здесь появится игрок</p></div>
+<div class="card"><h3>🎮 Участники</h3><p>Скоро здесь появится состав</p></div>
+</div>
+</section>
+<section id="news">
+<h2>Новости</h2>
+<div class="card">🔥 TEAM ROBLOX открывает набор новых игроков!</div>
+</section>
+</main>
+<footer>© 2026 TEAM ROBLOX</footer>
+</body>
+</html>
