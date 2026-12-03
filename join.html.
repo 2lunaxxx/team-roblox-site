@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Вступить — TEAM ROBLOX</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#fff4f5;font-family:Arial,sans-serif;color:#222}
+header{background:#c90024;color:white;text-align:center;padding:30px}
+header h1{margin:0;font-size:30px}
+main{max-width:520px;margin:30px auto;padding:25px;background:white;border-radius:20px;box-shadow:0 5px 25px #0001}
+h2{color:#c90024;text-align:center}
+label{display:block;font-weight:bold;margin:17px 0 7px}
+input,textarea{width:100%;padding:13px;border:1px solid #ccc;border-radius:9px;font-size:16px}
+textarea{min-height:100px;resize:vertical}
+button{width:100%;margin-top:22px;padding:15px;background:#c90024;color:white;border:0;border-radius:10px;font-size:17px;font-weight:bold}
+.back{display:block;text-align:center;margin-top:20px;color:#c90024}
+#result{display:none;background:#e8ffed;padding:15px;border-radius:10px;margin-top:15px}
+</style>
+</head>
+<body>
+<header><h1>TEAM ROBLOX</h1><p>Заявка на вступление</p></header>
+<main>
+<h2>ХОЧЕШЬ В НАШУ КОМАНДУ?</h2>
+<form id="application">
+<label>Твой Roblox-ник</label>
+<input name="nick" required placeholder="Например: Player123">
+<label>Игровой псевдоним</label>
+<input name="name" required placeholder="Как тебя называть?">
+<label>Возраст</label>
+<input name="age" type="number" min="1" max="99" required>
+<label>Любимые игры Roblox</label>
+<input name="games" required placeholder="Brookhaven, Blox Fruits...">
+<label>Почему хочешь вступить?</label>
+<textarea name="reason" required></textarea>
+<button type="submit">ОТПРАВИТЬ ЗАЯВКУ</button>
+</form>
+<div id="result">✅ Анкета заполнена! Для реальной отправки заявки администратору нужно подключить хранилище заявок.</div>
+<a class="back" href="index.html">← Вернуться на главную</a>
+</main>
+<script>
+document.getElementById("application").addEventListener("submit",function(e){
+e.preventDefault();
+document.getElementById("result").style.display="block";
+});
+</script>
+</body>
+</html>
