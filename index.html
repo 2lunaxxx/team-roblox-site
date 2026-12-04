@@ -1,68 +1,356 @@
 
+
 <!DOCTYPE html>
 <html lang="ru">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>TEAM ROBLOX</title>
+
 <style>
-*{box-sizing:border-box}
-body{
- margin:0;
- background:#101010;
- color:white;
- font-family:Arial,sans-serif;
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
-header{
- background:#d71920;
- padding:25px 15px;
- text-align:center;
+
+body {
+  background: #f4f4f6;
+  color: #171717;
+  font-family: Arial, sans-serif;
 }
-header h1{
- margin:0;
- font-size:36px;
- font-weight:900;
+
+header {
+  background: #b90019;
+  color: white;
+  padding: 25px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 18px;
 }
-header p{margin:8px 0 0}
-nav{
-<!DOCTYPE html>
-<html lang="ru">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TEAM ROBLOX</title>
-<style>
-*{box-sizing:border-box}
-body{margin:0;background:#101010;color:white;font-family:Arial}
-header{background:#d71920;text-align:center;padding:25px}
-header h1{margin:0;font-size:34px}
-nav{background:#222;padding:15px;text-align:center}
-nav a{color:white;text-decoration:none;margin:8px;font-weight:bold}
-.hero{text-align:center;padding:55px 15px;background:linear-gradient(130deg,#500000,#111,#d71920)}
-.hero h2{font-size:30px}
-section{max-width:1000px;margin:auto;padding:25px 15px}
-.title{border-left:5px solid #e31b23;padding-left:12px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px}
-.card{background:#202020;border:1px solid #d71920;border-radius:12px;padding:20px}
-.number{font-size:45px;color:#ed252b;font-weight:900}
-.nick{color:#aaa;margin:8px 0}
-.position{display:inline-block;background:#d71920;padding:8px 10px;border-radius:6px;font-size:12px;font-weight:bold}
-footer{text-align:center;background:#222;padding:25px;color:#aaa}
+
+.logo {
+  font-size: 30px;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+.logo span {
+  color: #ffccd3;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.hero {
+  background: linear-gradient(120deg,#850014,#e00027);
+  color: white;
+  padding: 90px 7%;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: clamp(38px,8vw,75px);
+  font-weight: 900;
+  margin-bottom: 18px;
+}
+
+.hero p {
+  font-size: 18px;
+  color: #ffe1e5;
+}
+
+.hero button {
+  margin-top: 30px;
+  padding: 15px 32px;
+  border: none;
+  background: white;
+  color: #b90019;
+  font-size: 15px;
+  font-weight: bold;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.container {
+  width: 90%;
+  max-width: 1150px;
+  margin: auto;
+}
+
+section {
+  padding: 60px 0;
+}
+
+.section-title {
+  font-size: 30px;
+  font-weight: 900;
+  border-left: 6px solid #c40020;
+  padding-left: 15px;
+  margin-bottom: 30px;
+}
+
+.about {
+  background: white;
+  border-radius: 12px;
+  padding: 30px;
+  line-height: 1.8;
+  box-shadow: 0 5px 20px #0000000c;
+}
+
+.players {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(230px,1fr));
+  gap: 18px;
+}
+
+.player {
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  border-bottom: 5px solid #c40020;
+  box-shadow: 0 5px 18px #0000000c;
+  transition: .2s;
+}
+
+.player:hover {
+  transform: translateY(-5px);
+}
+
+.number {
+  font-size: 43px;
+  font-weight: 900;
+  color: #c40020;
+  margin-bottom: 12px;
+}
+
+.player h3 {
+  font-size: 19px;
+  margin-bottom: 8px;
+}
+
+.nickname {
+  color: #b90019;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.position {
+  display: inline-block;
+  background: #ffe5e9;
+  color: #a00018;
+  border-radius: 5px;
+  padding: 7px 10px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.news {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+  gap: 20px;
+}
+
+.news-card {
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  border-top: 5px solid #c40020;
+  box-shadow: 0 5px 18px #0000000c;
+}
+
+.news-card h3 {
+  margin: 12px 0;
+}
+
+.news-card p {
+  color: #666;
+  line-height: 1.6;
+}
+
+.news-label {
+  color: #bd001d;
+  font-weight: bold;
+  font-size: 12px;
+}
+
+.achievements {
+  background: #191919;
+  color: white;
+  border-radius: 12px;
+  padding: 30px;
+  line-height: 2;
+}
+
+footer {
+  background: #171717;
+  color: white;
+  padding: 30px;
+  text-align: center;
+  margin-top: 30px;
+}
+
+footer span {
+  color: #ed1939;
+  font-weight: bold;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media(max-width:600px) {
+  header {
+    justify-content: center;
+    text-align: center;
+  }
+
+  nav {
+    justify-content: center;
+  }
+
+  .hero {
+    padding: 65px 5%;
+  }
+}
 </style>
 </head>
+
 <body>
 
 <header>
-<h1>TEAM ROBLOX</h1>
-<p>НАША КОМАНДА — НАША ИСТОРИЯ</p>
+  <div class="logo">TEAM <span>ROBLOX</span></div>
+
+  <nav>
+    <a href="#home">Главная</a>
+    <a href="#about">О команде</a>
+    <a href="#players">Состав</a>
+    <a href="#news">Новости</a>
+    <a href="#achievements">Достижения</a>
+  </nav>
 </header>
 
-<nav>
-<a href="#home">Главная</a>
-<a href="#about">О команде</a>
-<a href="#roster">Состав</a>
-<a href="#news">Новости</a>
-</nav>
-
 <div class="hero" id="home">
-<h2>WELCOME
+  <h1>TEAM ROBLOX</h1>
+  <p>НАША КОМАНДА — НАША ИСТОРИЯ</p>
+  <button onclick="document.getElementById('players').scrollIntoView()">
+    НАШ СОСТАВ
+  </button>
+</div>
+
+<main class="container">
+
+<section id="about">
+  <h2 class="section-title">О КОМАНДЕ</h2>
+
+  <div class="about">
+    <h2>Добро пожаловать в TEAM ROBLOX!</h2>
+    <p>
+      TEAM ROBLOX — игровая команда, объединённая
+      любовью к хоккею, командной игре и победам.
+      Здесь каждый игрок является частью одной большой команды.
+    </p>
+  </div>
+</section>
+
+<section id="players">
+  <h2 class="section-title">🏒 СОСТАВ TEAM ROBLOX</h2>
+
+  <div class="players">
+
+    <div class="player">
+      <div class="number">77</div>
+      <h3>Фёдор Кораблин</h3>
+      <div class="nickname">MLONKI</div>
+      <span class="position">НАПАДАЮЩИЙ</span>
+    </div>
+
+    <div class="player">
+      <div class="number">74</div>
+      <h3>Максим Филатов</h3>
+      <div class="nickname">twenqx</div>
+      <span class="position">НАПАДАЮЩИЙ</span>
+    </div>
+
+    <div class="player">
+      <div class="number">26</div>
+      <h3>Ельшин Давид</h3>
+      <div class="nickname">sharkov</div>
+      <span class="position">НАПАДАЮЩИЙ</span>
+    </div>
+
+    <div class="player">
+      <div class="number">19</div>
+      <h3>Носков Платон</h3>
+      <div class="nickname">sigma_platik</div>
+      <span class="position">ЗАЩИТНИК</span>
+    </div>
+
+    <div class="player">
+      <div class="number">28</div>
+      <h3>Сергей Мельниченко</h3>
+      <div class="nickname">hdjsme8</div>
+      <span class="position">ЗАЩИТНИК / ВРАТАРЬ</span>
+    </div>
+
+    <div class="player">
+      <div class="number">23</div>
+      <h3>Перышкин Артем</h3>
+      <div class="nickname">poneehev</div>
+      <span class="position">ВРАТАРЬ / ЗАЩИТНИК</span>
+    </div>
+
+  </div>
+</section>
+
+<section id="news">
+  <h2 class="section-title">НОВОСТИ КОМАНДЫ</h2>
+
+  <div class="news">
+    <div class="news-card">
+      <div class="news-label">TEAM NEWS</div>
+      <h3>Добро пожаловать!</h3>
+      <p>Следите за новостями и событиями TEAM ROBLOX.</p>
+    </div>
+
+    <div class="news-card">
+      <div class="news-label">ROSTER</div>
+      <h3>Наш состав</h3>
+      <p>Знакомьтесь с игроками нашей команды.</p>
+    </div>
+  </div>
+</section>
+
+<section id="achievements">
+  <h2 class="section-title">НАШИ ДОСТИЖЕНИЯ</h2>
+
+  <div class="achievements">
+    🏆 История побед TEAM ROBLOX<br>
+    🏒 Командный дух<br>
+    🔴⚪ Красно-белые цвета команды<br>
+    ⭐ Вместе к новым вершинам!
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p><span>TEAM ROBLOX</span></p>
+  <p>НАША КОМАНДА — НАША ИСТОРИЯ</p>
+  <p>© 2026 TEAM ROBLOX</p>
+</footer>
+
+</body>
+</html>
